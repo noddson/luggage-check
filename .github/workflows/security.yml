@@ -42,7 +42,7 @@ jobs:
 
   application-validation:
     name: Application validation
-    # Playwright 1.60 supports Ubuntu 24.04.
+    # Keep the runner aligned with Playwright’s supported Ubuntu releases.
     runs-on: ubuntu-24.04
     permissions:
       contents: read
