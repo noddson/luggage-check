@@ -55,6 +55,8 @@ This supports loading from:
 
 ## Run locally
 
+Use Node.js 22 or later. CI runs the development checks on Node.js 22.
+
 ```bash
 npm start
 ```
